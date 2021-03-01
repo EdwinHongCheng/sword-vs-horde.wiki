@@ -17,4 +17,4 @@ Sword vs. Horde is a hack and slash game where a swordsman protects villages fro
 
 ### 6. Have a basic tutorial page that explains the game's controls to the player
 
-### 7. Have buttons to pause/resume the game, as well as a button to restart the level
+### 7. Have buttons to pause/resume the game

@@ -1,1 +1,1 @@
-Welcome to the sword-vs-horde wiki!
+Welcome to the Sword VS Horde wiki!

@@ -16,7 +16,7 @@
 ### Day 4: 
 + Add music, and a toggle on/off button 
 + Add a basic tutorial page
-+ Add buttons to pause/resume the game, and a button to restart the current level
++ Add buttons to pause/resume the game
 
 ### Day 5: 
 + More game balancing (tweaking each level, modifying the swordsman's movement and attack, etc.)

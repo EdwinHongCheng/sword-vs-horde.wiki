@@ -1,6 +1,6 @@
 Welcome to the Sword vs. Horde wiki!
 
-# Sword vs. Horde Design Documents
+##  Sword vs. Horde Design Documents
 
 [Sword vs. Horde Live](#)
 

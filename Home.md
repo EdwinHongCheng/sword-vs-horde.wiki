@@ -4,8 +4,8 @@ Welcome to the Sword vs. Horde wiki!
 
 [Sword vs. Horde Live](#)
 
-+ [Background](background)
-+ [Functionality & MVP](mvp-list)
-+ [Wireframes](wireframes)
-+ [Architecture and Technologies](architecture-and-technologies)
-+ [Implementation Timeline](timeline)
++ [Background](Background)
++ [Functionality & MVP](MVP-List)
++ [Wireframes](Wireframes)
++ [Architecture and Technologies](Architecture-and-Technologies)
++ [Implementation Timeline](Timeline)

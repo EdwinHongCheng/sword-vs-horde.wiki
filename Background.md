@@ -1,0 +1,1 @@
+Sword vs. Horde is a hack and slash game where a swordsman protects villages from incoming hordes of enemies. By using the keyboard buttons, players will be able to control the samurai's movements and sword swings, and will need to quickly move across the terrain to intercept enemies and cut them down before enemies reach the villages.

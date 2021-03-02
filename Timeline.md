@@ -10,15 +10,15 @@
 + Complete the very 1st level of the game
 
 ### Day 3: 
-+ Create 2+ more levels that are progressively more difficult
-+ Add some artistic polish to the village, swordsman, and enemies
-
-### Day 4: 
 + Add music, and a toggle on/off button 
 + Add a basic tutorial page
 + Add buttons to pause/resume the game
 
+### Day 4: 
++ Create 2+ more levels that are progressively more difficult
++ Add some artistic polish to the village, swordsman, and enemies
+
 ### Day 5: 
 + More game balancing (tweaking each level, modifying the swordsman's movement and attack, etc.)
 + Add more CSS to polish the game
-+ Design another level
++ Bonus: Design another level
